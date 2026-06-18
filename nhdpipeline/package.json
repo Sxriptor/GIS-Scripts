@@ -1,0 +1,25 @@
+{
+  "name": "nhd-pipeline",
+  "version": "1.0.0",
+  "description": "Extract and process NHD GeoPackage files to JSON",
+  "main": "index.js",
+  "type": "commonjs",
+  "bin": {
+    "nhd-pipeline": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "process": "node index.js"
+  },
+  "keywords": [
+    "nhd",
+    "hydrography",
+    "geospatial"
+  ],
+  "dependencies": {
+    "better-sqlite3": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

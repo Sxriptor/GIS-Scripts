@@ -1,0 +1,5 @@
+*.pmtiles
+*.mbtiles
+*.fgb
+__pycache__/
+*.pyc

@@ -1,0 +1,67 @@
+{
+  "outputDir": "scripts/route-hars",
+  "boundsFile": "scripts/route-bounds.json",
+  "proxy": {
+    "serverHost": "gw.dataimpulse.com",
+    "startPort": 10000,
+    "username": "3f6a421a37147505946b__cr.us",
+    "password": "9503ea621fb7c5e4"
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "stepDelayMs": 650,
+  "segmentDelayMs": 900,
+  "drawMode": "waypoints",
+  "centerBeforeRoute": true,
+  "centerStepPx": 48,
+  "centerDelayMs": 650,
+  "scan": {
+    "columns": 4,
+    "rows": 3,
+    "horizontalSteps": 8,
+    "verticalSteps": 6,
+    "settleMs": 1200,
+    "startDirection": "right"
+  },
+  "bboxScan": {
+    "method": "drag",
+    "pointSettleMs": 500,
+    "pointSettleMinMs": 90,
+    "pointSettleMaxMs": 180,
+    "extraPauseMinMs": 15,
+    "extraPauseMaxMs": 45,
+    "gotoTimeoutMs": 20000,
+    "gotoRetries": 1,
+    "dragPixelsX": 1050,
+    "dragPixelsY": 650,
+    "dragSteps": 7,
+    "clickAfterDrag": true,
+    "clickAfterDragDelayMinMs": 15,
+    "clickAfterDragDelayMaxMs": 35,
+    "maxHorizontalDragsPerRow": 500,
+    "maxVerticalDragsPerRow": 20,
+    "stuckLimit": 4,
+    "stepByZoom": {
+      "7": 0.5,
+      "8": 0.35,
+      "9": 0.24,
+      "10": 0.16,
+      "11": 0.11,
+      "12": 0.075,
+      "13": 0.05,
+      "14": 0.035,
+      "15": 0.025
+    }
+  },
+  "keyMap": {
+    "right": "ArrowRight",
+    "left": "ArrowLeft",
+    "down": "ArrowDown",
+    "up": "ArrowUp"
+  },
+  "routes": [
+  { "name": "UT", "mode": "bbox", "baseUrl": "url", "zooms": [11, 12], "bounds": { "north": 41.75, "south": 36.91, "west": -113.99, "east": -109.07 } }
+  ]
+}
